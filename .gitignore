@@ -1,0 +1,23 @@
+# Local machine dumps and backups
+*.bin
+*.rom
+*.fd
+NVRAM*.txt
+NVRAM_*.txt
+*CpuSetup*.txt
+all_backup*.txt
+本机BIOS*.bin
+最终总结_功耗解锁.md
+backups/
+
+# Runtime and secrets
+*.log
+*.tmp
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+*.pfx
+*.pem
+*.key
