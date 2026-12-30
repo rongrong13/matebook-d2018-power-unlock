@@ -9,7 +9,7 @@
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207-5391FE?style=for-the-badge&logo=powershell)](https://github.com/PowerShell/PowerShell)
 [![License](https://img.shields.io/badge/license-MITNC--1.1-orange?style=for-the-badge)](LICENSE)
 
-[简体中文](#-简体中文) · [English](#-english) · [Safety Guide](docs/POWER-PLAYBOOK.md) · [Security](SECURITY.md)
+[简体中文](#-简体中文) · [English](#-english) · [Safety Guide](docs/POWER-PLAYBOOK.md) · [Security](SECURITY.md) · [Research Notice](NOTICE.md)
 
 </div>
 
@@ -132,6 +132,12 @@ IMON Slope 会影响 CPU 自己的功耗计量，因此监控软件显示的瓦�
 
 公开示例只描述偏移、公式、预设和检查逻辑，不携带可识别到具体机器的数据。
 
+### 学习研究用途与免责声明
+
+本项目仅供个人学习、硬件与软件研究、互操作性研究、教学讨论，以及对本人所有或已获明确授权的兼容设备进行可逆测试。**中国法下不存在普遍适用的“下载后 24 小时内删除即可免责”规则**；本项目不依赖这种说法，也不授权传播第三方专有软件、固件、驱动、密钥或设备唯一标识。
+
+完整的使用条件、散热安全边界与责任限制见 [NOTICE.md](NOTICE.md)。
+
 ### 测试
 
 解析与字节变更逻辑可在没有 H2OUVE、也不触碰硬件的环境中测试：
@@ -178,6 +184,10 @@ pwsh -File .\tests\Core.Tests.ps1
 ### Privacy and distribution
 
 No BIOS image, ACPI table, NVRAM dump, `CpuSetup` capture, serial number, product key, local path, H2OUVE binary, or driver is distributed. Runtime backups stay local and may contain sensitive machine data.
+
+### Research-use notice
+
+This project is intended only for personal study, hardware and software research, interoperability study, education, and reversible testing on devices you own or are expressly authorized to maintain. There is no generally applicable “delete within 24 hours” exemption in PRC law, and this project does not rely on one. See [NOTICE.md](NOTICE.md) for the full notice, safety boundaries, and responsibility limitations.
 
 ### License
 
